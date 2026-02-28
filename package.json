@@ -1,0 +1,40 @@
+{
+  "name": "dex-git-diff",
+  "version": "0.1.0",
+  "description": "Custom Git diff driver for Dex tasks.jsonl",
+  "type": "module",
+  "bin": {
+    "dex-git-diff": "bin/dex-git-diff.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "scripts/dex-tasks-textconv.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "dex",
+    "git",
+    "diff",
+    "textconv",
+    "jsonl"
+  ],
+  "license": "MIT",
+  "author": "<YOUR_NAME>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scottwater/dex-git-diff.git"
+  },
+  "homepage": "https://github.com/scottwater<ORG_OR_USER>/dex-git-diff#readme",
+  "bugs": {
+    "url": "https://github.com/scottwater<ORG_OR_USER>/dex-git-diff/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
